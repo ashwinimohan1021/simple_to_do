@@ -1,0 +1,21 @@
+.title {
+  font-size: 25px;
+  font-family: 'roboto';
+  margin-right:10px;
+}
+.delete-btn {
+  border: 2px solid #ff0b37;
+  border-radius: 8px;
+  background-color: white;
+  padding: 8px;
+  font-size: 20px;
+  font-family: 'roboto';
+  width: 150px;
+  height:80px;
+}
+.list-container{
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  margin-bottom:10px;
+}
